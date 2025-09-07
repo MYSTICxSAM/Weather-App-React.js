@@ -1,4 +1,4 @@
-import InfoBox from "./infobox";
+import InfoBox from "./Infobox";
 import SearchBox from "./SearchBox";
 import {useState} from 'react';
 export default function WeatherApp(){
