@@ -1,0 +1,18 @@
+.SearchBox {
+  text-align: center;
+}
+
+.SearchBox h3 {
+  font-size: 2rem;
+  background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80');
+  background-position: center;
+  width: 400px;
+  height: 80px;   /* height bhi fix karo */
+  
+  margin: 0 auto;  /* isse h3 pura center me aayega */
+  display: flex;   
+  align-items: center;   /* text vertically center */
+  justify-content: center; /* text horizontally center */
+  color: rgb(255, 255, 255); 
+  border-radius: 25px; 
+}
